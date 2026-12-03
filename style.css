@@ -12,15 +12,15 @@ header{position:sticky;top:0;z-index:50;background:var(--md);border-bottom:3px s
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 0}
 .brand img{height:76px;width:76px;object-fit:cover;border-radius:50%}
 nav ul{list-style:none;display:flex;gap:4px;flex-wrap:wrap}
-nav a{display:block;padding:8px 12px;color:#fff;text-decoration:none;font-size:.88rem;font-weight:500;border-radius:6px;transition:.2s}
-nav a:hover{background:rgba(255,255,255,.12)}
+nav a{display:block;padding:8px 12px;background:var(--g);color:var(--md);text-decoration:none;font-size:.88rem;font-weight:500;border-radius:6px;transition:.2s}
+nav a:hover{background:#ffd23f}
 nav a.on{background:var(--g);color:var(--md);font-weight:600}
 .dd{position:relative}
 .dd>div{display:none;position:absolute;top:100%;left:0;background:var(--md);border:1px solid var(--g);border-radius:8px;min-width:200px;padding:6px;z-index:60;opacity:0;transform:translateY(-8px);visibility:hidden}
 .dd:hover>div,.dd:focus-within>div{display:block;visibility:visible;animation:committee-subnav-open .25s ease-out forwards}
 .dd>div a{font-size:.85rem}
 @keyframes committee-subnav-open{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
-.burger{display:none;background:none;border:2px solid var(--g);color:var(--g);font-size:1.4rem;border-radius:6px;padding:2px 10px;cursor:pointer}
+.burger{display:none;background:var(--g);border:2px solid var(--g);color:var(--md);font-size:1.4rem;border-radius:6px;padding:2px 10px;cursor:pointer}
 /* hero */
 .hero{position:relative;overflow:hidden;color:#fff;padding:70px 0 80px;background:var(--md)}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(60,6,3,.93) 35%,rgba(122,14,8,.55))}
